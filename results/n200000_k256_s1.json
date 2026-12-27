@@ -1,0 +1,33 @@
+{
+  "n": 200000,
+  "k": 256,
+  "d": 128,
+  "seed": 1,
+  "points_per_cluster": 781.25,
+  "km_iters": 10,
+  "em_iters": 90,
+  "warm_start_before_em": {
+    "mbar": {
+      "0.5/K": 1.435075,
+      "1/K": 1.395565,
+      "2/K": 1.35339
+    },
+    "loglik_per_point": -576.35231,
+    "median_sigma2": 484.9434814453125,
+    "median_second_resp_times_K": 0.1445409059524536
+  },
+  "after_em": {
+    "mbar": {
+      "0.5/K": 1.40341,
+      "1/K": 1.36468,
+      "2/K": 1.32352
+    },
+    "loglik_per_point": -575.22662375,
+    "median_sigma2": 458.091064453125,
+    "median_second_resp_times_K": 0.07294861227273941
+  },
+  "share_with_2_lists_at_1/K": 0.36468,
+  "seconds": 37.0,
+  "subset_seed": 0,
+  "dataset": "SIFT1M base"
+}
