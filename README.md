@@ -19,7 +19,7 @@ The paper stores each vector in the top-2 clusters whose responsibility is above
 - Holding points per cluster fixed, m-bar rises with K. At about 49 points per cluster it goes 1.055, 1.125, 1.219, 1.310 for K = 64, 256, 1024, 4096. At about 195 points per cluster it goes 1.174, 1.296, 1.411 for K = 64, 256, 1024.
 - Holding N fixed at 200k, m-bar rises from K = 64 to 1024 (1.240, 1.365, 1.411) and then falls at K = 4096 (1.310), where each cluster has only about 49 points.
 - More points per cluster at the same K gives a higher m-bar. At K = 1024 it is 1.219, 1.411 and 1.489 at about 49, 195 and 977 points per cluster.
-- Refitting with EM lowers m-bar compared with the k-means warm start at every setting, by 0.017 to 0.090. The drop is larger when clusters are small.
+- Refitting with EM lowers m-bar compared with the k-means warm start at every setting, by 0.017 to 0.091. The drop is larger when clusters are small.
 - Seed-to-seed spread is small: at most 0.010 between seeds at any setting.
 
 Full table in `table.md`; raw per-run outputs in `results/`.
